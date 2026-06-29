@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Ducati Showcase - Experience premium superbikes, adventure touring models, and iconic naked bikes built for style, sophistication, and pure performance.">
+  <title>Ducati Showcase | Style, Sophistication & Performance</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-red">DUCATI</span> <span class="logo-white">SHOWCASE</span>
+      </a>
+      
+      <!-- Desktop Nav Links -->
+      <nav class="nav-menu" id="navMenu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#models" class="nav-link">Models</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- Toggle Button for Mobile -->
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-menu"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="hero-tagline">The Art of Speed</span>
+      <h1 class="hero-title">Style. Sophistication. <br><span class="text-highlight">Performance.</span></h1>
+      <p class="hero-subtitle">Discover the thrill of precision Italian engineering. Explore the collection that redefines the limits of speed and aesthetic luxury.</p>
+      <div class="hero-buttons">
+        <a href="#models" class="btn btn-primary">Explore Bikes</a>
+        <a href="#about" class="btn btn-secondary">Learn Heritage</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span class="mouse">
+        <span class="wheel"></span>
+      </span>
+      <span class="scroll-text">Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- Featured Models Section -->
+  <section id="models" class="models-section">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">Redefining standards</span>
+        <h2 class="section-title">Featured Models</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="models-grid">
+        <!-- Model Card 1 -->
+        <article class="model-card">
+          <div class="model-img-wrapper">
+            <img src="images/panigale.png" alt="Ducati Panigale V4" class="model-img">
+            <div class="model-badge">Superbike</div>
+          </div>
+          <div class="model-info">
+            <h3 class="model-name">Panigale V4</h3>
+            <p class="model-desc">Born to race. The pinnacle of Ducati superbikes, combining aerodynamic design, raw power, and state-of-the-art racetrack electronics.</p>
+            <div class="model-footer">
+              <span class="model-price">From $24,495</span>
+              <a href="#contact" class="btn-text">
+                Inquire Now
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="arrow-icon"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Model Card 2 -->
+        <article class="model-card">
+          <div class="model-img-wrapper">
+            <img src="images/multistrada.png" alt="Ducati Multistrada V4" class="model-img">
+            <div class="model-badge">Touring</div>
+          </div>
+          <div class="model-info">
+            <h3 class="model-name">Multistrada V4</h3>
+            <p class="model-desc">Rules all roads. Versatility meets sports-touring performance, built for long distances, rugged trails, and maximum rider comfort.</p>
+            <div class="model-footer">
+              <span class="model-price">From $26,895</span>
+              <a href="#contact" class="btn-text">
+                Inquire Now
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="arrow-icon"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Model Card 3 -->
+        <article class="model-card">
+          <div class="model-img-wrapper">
+            <img src="images/monster.png" alt="Ducati Monster" class="model-img">
+            <div class="model-badge">Naked</div>
+          </div>
+          <div class="model-info">
+            <h3 class="model-name">Monster</h3>
+            <p class="model-desc">Just fun. Compact, sporty, and incredibly agile. The original naked street bike, stripped down to the essentials for pure riding pleasure.</p>
+            <div class="model-footer">
+              <span class="model-price">From $12,995</span>
+              <a href="#contact" class="btn-text">
+                Inquire Now
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="arrow-icon"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about-section">
+    <div class="about-overlay-bg"></div>
+    <div class="section-container about-grid">
+      <div class="about-visual">
+        <div class="about-card-glow"></div>
+        <div class="about-image-card">
+          <div class="stat-badge">
+            <span class="stat-num">1926</span>
+            <span class="stat-label">Bologna, Italy</span>
+          </div>
+          <img src="images/hero.png" alt="Ducati Heritage Showroom" class="about-img">
+        </div>
+      </div>
+      
+      <div class="about-content">
+        <span class="section-tag">Since 1926</span>
+        <h2 class="section-title">The Ducati Heritage</h2>
+        <div class="section-line"></div>
+        <p class="about-p">Ducati was founded in 1926 by the Ducati brothers in Bologna, Italy. From its humble origins as a manufacturer of radio components, it grew into a global symbol of mechanical excellence, racetrack dominance, and elegant industrial design.</p>
+        <p class="about-p">Every Ducati motorcycle combines style, sophistication, and performance in absolute harmony. Driven by competition, our engineering represents a dedication to desmodromic valve control, advanced aerodynamics, and structural lightweight design.</p>
+        
+        <div class="about-features">
+          <div class="feat-item">
+            <div class="feat-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+            </div>
+            <div>
+              <h4 class="feat-title">Italian Styling</h4>
+              <p class="feat-desc">Curves and sharp lines sculpted by passion and wind tunnels.</p>
+            </div>
+          </div>
+          <div class="feat-item">
+            <div class="feat-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            </div>
+            <div>
+              <h4 class="feat-title">Desmodromic Engine</h4>
+              <p class="feat-desc">Unique valve actuation for extreme power and safety at high RPM.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact-section">
+    <div class="section-container">
+      <div class="section-header text-center">
+        <span class="section-tag">Begin Your Journey</span>
+        <h2 class="section-title">Request Information</h2>
+        <div class="section-line mx-auto"></div>
+        <p class="section-subtitle">Get in touch with our showroom experts. Select a model or ask any question about customization options, pricing, and test rides.</p>
+      </div>
+
+      <div class="contact-wrapper">
+        <!-- Contact Info Card -->
+        <div class="contact-info-card">
+          <h3>Showroom Details</h3>
+          <p class="info-p">Visit us or get in touch through our premium sales channel.</p>
+          
+          <div class="info-items">
+            <div class="info-item">
+              <div class="info-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              </div>
+              <div class="info-text">
+                <strong>Address</strong>
+                <span>120 Panigale Street, Bologna, 40132 Italy</span>
+              </div>
+            </div>
+            
+            <div class="info-item">
+              <div class="info-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              </div>
+              <div class="info-text">
+                <strong>Phone</strong>
+                <span>+39 051 641 3111</span>
+              </div>
+            </div>
+            
+            <div class="info-item">
+              <div class="info-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </div>
+              <div class="info-text">
+                <strong>Email</strong>
+                <span>concierge@ducatishowcase.com</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" required placeholder="John Doe">
+              <span class="error-msg" id="nameError">Name is required</span>
+            </div>
+            
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" required placeholder="john@example.com">
+              <span class="error-msg" id="emailError">Please enter a valid email</span>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required placeholder="I would like to inquire about pricing/test rides for..."></textarea>
+            <span class="error-msg" id="messageError">Message cannot be empty</span>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block" id="submitBtn">
+            <span class="btn-text-content">Submit Inquiry</span>
+            <span class="spinner" id="formSpinner"></span>
+          </button>
+          
+          <div class="form-alert" id="formAlert"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <span class="logo-red">DUCATI</span> <span class="logo-white">SHOWCASE</span>
+        </a>
+        <p class="footer-tagline">Precision Italian engineering. Sculpted with emotion.</p>
+      </div>
+      
+      <div class="footer-socials">
+        <a href="#" class="social-link" aria-label="Instagram">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="Twitter">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="YouTube">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.41 19c1.71.46 8.59.46 8.59.46s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96 29 29 0 0 0 .46-5.33 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="Facebook">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+        </a>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2026 Ducati Showcase. All rights reserved. Built for showcase purposes. Inspired by Ducati Motor Holding S.p.A.</p>
+    </div>
+  </footer>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
